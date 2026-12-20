@@ -89,7 +89,7 @@ def pricing():
               ["For larger websites that need a more involved structure or additional features.",
                "This might include a substantial archive, searchable catalog, event system, online store, or content migration.",
                "The price depends on what needs to be built and how much existing material needs to be transferred."],
-              ["Everything relevant from the Custom Website tier", "Large archives", "Searchable catalogs", "E-commerce or donation integrations", "Event registration or ticketing", "More complex content management", "Custom interactive features", "Two consolidated revision rounds", "30 days of post-launch support", "Ongoing Care Plan at $49.99/month"],
+              ["Everything relevant from the Custom Website tier", "Large archives", "Searchable catalogs", "E-commerce or donation integrations", "Event registration or ticketing", "More complex content management", "Custom interactive features", "Two consolidated revision rounds", "30 days of post-launch support", "Ongoing Care Plan at $49/month"],
               "Determined by scope, often around two weeks for projects in this range.", "Discuss a Larger Project"),
     ])
     body = f'''{hero("A website doesn&rsquo;t have to cost thousands.", ["Most of the websites I build cost between $800 and $1,500. That includes custom design, the pages you need, and help getting everything online.", "If you only need something simple, I offer starter websites for $500 to $800. Larger projects, particularly those involving archives, online stores, or custom features, start at $1,500 and are priced by scope. Most of them land under $3,000.", "I&rsquo;ll give you a written estimate before any work begins."])}
@@ -138,9 +138,10 @@ def pricing():
         <div class="col"><h3>Larger Revision Session</h3><p class="price-tag">$150</p><p>A larger collection of routine updates or minor layout revisions, generally requiring up to three hours.</p><p>Includes an optional phone call first, so you can give me more context.</p></div>
       </div>
       <h3 style="margin:3rem 0 1.2rem">Monthly plans</h3>
-      <div class="plan-list two-up">
+      <div class="plan-list">
         <div class="col"><h3>Edits Plan</h3><p class="price-tag">$19.99/month</p><p><em>For Starter Sites and Custom Websites</em></p><p>One batch of routine changes each month, up to about 20 minutes of work.</p><p>Suitable for clients who occasionally need a date, photograph, announcement, or short passage updated.</p></div>
-        <div class="col"><h3>Care Plan</h3><p class="price-tag">$49.99/month</p><p><em>For Full Builds</em></p><p>Up to three batches of routine updates each month, together requiring no more than approximately 45 minutes of work.</p><p>Includes basic uptime monitoring and priority scheduling.</p></div>
+        <div class="col"><h3>Care Plan</h3><p class="price-tag">$49/month</p><p><em>For Full Builds</em></p><p>Up to three batches of routine updates each month, together requiring no more than approximately 45 minutes of work.</p><p>Includes basic uptime monitoring and priority scheduling.</p></div>
+        <div class="col"><h3>Content Plan</h3><p class="price-tag">$99/month</p><p><em>For sites that add new material regularly</em></p><p>Ongoing additions each month, such as new books, people, documents, and events, together requiring no more than approximately two hours of work.</p><p>Includes everything in the Care Plan.</p></div>
       </div>
       <p class="center-note" style="margin-top:2rem">New pages, major redesigns, custom features, and extensive content entry are quoted separately.</p>
     </div>
